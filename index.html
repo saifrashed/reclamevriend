@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="nl">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e4017e">
+  <meta name="description"
+    content="Bereik mensen in jouw buurt met een advertentie op Facebook en Instagram. ReclameVriend helpt je persoonlijk op weg.">
+  <title>ReclameVriend | Zet jezelf op de kaart</title>
+  <link rel="icon" href="icon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span><b>✓</b> Persoonlijk contact</span>
+      <span><b>✓</b> Facebook &amp; Instagram</span>
+      <span><b>✓</b> Voor ieder budget</span>
+      <span><b>✓</b> Altijd een eindrapport</span>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="ReclameVriend, naar boven"><img src="logo.png"
+          alt="ReclameVriend.nl - Zet jezelf op de kaart"></a>
+      <nav class="navigation" aria-label="Hoofdnavigatie">
+        <a href="#pakketten">Pakketten</a>
+        <a href="#voorbeelden">Voorbeelden</a>
+        <a href="#hoe-werkt-het">Zo werkt het</a>
+        <a href="#veelgestelde-vragen">Veelgestelde vragen</a>
+      </nav>
+      <a class="support" href="https://wa.me/31640727258" target="_blank" rel="noopener noreferrer"><span
+          class="support-icon">♧</span> <span>Hulp nodig?<strong> WhatsApp ons</strong></span></a>
+      <a class="mobile-support" href="https://wa.me/31640727258" aria-label="WhatsApp ons">WhatsApp ↗</a>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-decoration hero-decoration-one"></div>
+      <div class="hero-decoration hero-decoration-two"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow"><span>✦</span> JOUW VERHAAL, MEER GEZIEN</div>
+          <h1>Goed verhaal?<br><em>Meer bereik.</em></h1>
+          <p>Van je nieuwste idee tot je volgende grote stap. Met een advertentie op Facebook en Instagram bereik je
+            precies de mensen bij jou in de buurt.</p>
+          <div class="hero-benefits">
+            <span><i>✓</i> Lekker makkelijk geregeld</span>
+            <span><i>✓</i> Persoonlijke hulp via WhatsApp</span>
+            <span><i>✓</i> Al vanaf € 179 per campagne</span>
+          </div>
+          <div class="hero-note"><span class="avatar">R</span><span><strong>Een vriend die met je
+                meedenkt.</strong><br>Wij helpen je graag op weg.</span><span class="hero-note-stars">★★★★★</span></div>
+        </div>
+
+        <div class="form-card" id="aanvragen">
+          <div class="form-heading">
+            <div><span class="form-kicker">LATEN WE BEGINNEN</span>
+              <h2>Vertel ons over je advertentie</h2>
+              <p>Vul je wensen in. Wij denken met je mee!</p>
+            </div>
+            <span class="form-heading-icon">↗</span>
+          </div>
+          <div class="progress" aria-label="Voortgang aanvraag"><span class="progress-item active"
+              data-step-label="0"><b>1</b><span>Advertentie</span></span><span class="progress-line"></span><span
+              class="progress-item" data-step-label="1"><b>2</b><span>Doelgroep</span></span><span
+              class="progress-line"></span><span class="progress-item"
+              data-step-label="2"><b>3</b><span>Pakket</span></span><span class="progress-line"></span><span
+              class="progress-item" data-step-label="3"><b>4</b><span>Gegevens</span></span></div>
+          <form id="request-form">
+            <fieldset class="form-step" data-step="0">
+              <legend>Wat wil je onder de aandacht brengen?</legend>
+              <label for="headline">Koptekst <span>*</span></label>
+              <input id="headline" name="Koptekst" placeholder="Bijv. Ontdek onze nieuwe menukaart" required>
+              <label for="description">Beschrijving <span>*</span></label>
+              <textarea id="description" name="Beschrijving" rows="2" placeholder="Vertel iets meer over je advertentie"
+                required></textarea>
+              <div class="form-row">
+                <div><label for="contact-method">Hoe bereiken mensen je? <span>*</span></label><select
+                    id="contact-method" name="Bereikbaar via" required>
+                    <option value="">Maak een keuze</option>
+                    <option>Bellen</option>
+                    <option>WhatsApp</option>
+                    <option>Website</option>
+                  </select></div>
+                <div><label for="contact-target" id="contact-target-label">Telefoonnummer of link
+                    <span>*</span></label><input id="contact-target" name="Telefoonnummer of link advertentie"
+                    placeholder="Telefoonnummer of link" required></div>
+              </div>
+              <label for="creative">Afbeelding of flyer <small>(optioneel)</small></label>
+              <input id="creative" class="file-input" type="file" accept="image/*,application/pdf" multiple>
+              <p class="field-help">Je kunt je bestanden na het openen zelf toevoegen in WhatsApp.</p>
+            </fieldset>
+            <fieldset class="form-step" data-step="1" hidden>
+              <legend>Wie mag jouw advertentie zien?</legend>
+              <label for="location">Plaats of postcode <span>*</span></label><input id="location"
+                name="Plaats of postcode" placeholder="Bijv. Utrecht of 3511 AA" required>
+              <label for="radius">Straal rondom deze locatie</label><select id="radius" name="Straal">
+                <option>5 km</option>
+                <option selected>10 km</option>
+                <option>15 km</option>
+                <option>20 km</option>
+                <option>25 km</option>
+                <option>50 km</option>
+              </select>
+              <div class="form-row">
+                <div><label for="age-from">Leeftijd vanaf</label><input id="age-from" name="Leeftijd vanaf"
+                    type="number" min="18" max="65" value="18" required></div>
+                <div><label for="age-to">Leeftijd tot</label><select id="age-to" name="Leeftijd tot">
+                    <option selected>65+</option>
+                    <option>65</option>
+                    <option>60</option>
+                    <option>55</option>
+                    <option>50</option>
+                    <option>45</option>
+                    <option>40</option>
+                    <option>35</option>
+                    <option>30</option>
+                    <option>25</option>
+                    <option>18</option>
+                  </select></div>
+              </div>
+              <p class="field-help">We bespreken vooraf samen de mogelijkheden voor jouw doelgroep.</p>
+            </fieldset>
+            <fieldset class="form-step" data-step="2" hidden>
+              <legend>Welk pakket past bij jou?</legend>
+              <div class="package-options">
+                <label><input type="radio" name="Pakket" value="Start - € 179" required><span><b>Start</b><small>14
+                      dagen · € 70 advertentiebudget</small><strong>€ 179</strong></span></label>
+                <label><input type="radio" name="Pakket" value="Groei - € 279" checked><span><b>Groei
+                      <em>Aanbevolen</em></b><small>14 dagen · € 140 advertentiebudget</small><strong>€
+                      279</strong></span></label>
+                <label><input type="radio" name="Pakket" value="Pro - € 399"><span><b>Pro</b><small>30 dagen · € 220
+                      advertentiebudget</small><strong>€ 399</strong></span></label>
+              </div>
+              <label for="start-date">Gewenste startdatum <span>*</span></label><input id="start-date"
+                name="Gewenste startdatum" type="date" required>
+              <p class="field-help">Alle prijzen zijn inclusief btw. We stemmen de startdatum samen af.</p>
+            </fieldset>
+            <fieldset class="form-step" data-step="3" hidden>
+              <legend>Hoe kunnen we je bereiken?</legend>
+              <div class="form-row">
+                <div><label for="name">Naam <span>*</span></label><input id="name" name="Naam" autocomplete="name"
+                    required></div>
+                <div><label for="customer-type">Ik ben <span>*</span></label><select id="customer-type" name="Ik ben"
+                    required>
+                    <option value="">Maak een keuze</option>
+                    <option>Particulier</option>
+                    <option>Ondernemer</option>
+                  </select></div>
+              </div>
+              <div class="form-row" id="business-fields" hidden>
+                <div><label for="business">Bedrijfsnaam <span>*</span></label><input id="business" name="Bedrijfsnaam">
+                </div>
+                <div><label for="kvk">KVK-nummer <span>*</span></label><input id="kvk" name="KVK-nummer"
+                    inputmode="numeric" pattern="[0-9]{8}" title="Vul 8 cijfers in"></div>
+              </div>
+              <div class="form-row">
+                <div><label for="email">E-mailadres <span>*</span></label><input id="email" name="E-mail" type="email"
+                    autocomplete="email" required></div>
+                <div><label for="phone">Telefoonnummer <span>*</span></label><input id="phone" name="Telefoon"
+                    type="tel" autocomplete="tel" required></div>
+              </div>
+              <label for="social">Link naar Facebookpagina of Instagram <small>(optioneel)</small></label><input
+                id="social" name="Sociale pagina" type="url" placeholder="https://">
+              <label class="checkbox"><input type="checkbox" name="Akkoord" value="Ja" required><span>Ik ga akkoord met
+                  de <a href="#voorwaarden">voorwaarden en privacyinformatie</a>. <b>*</b></span></label>
+            </fieldset>
+            <div class="form-actions"><button class="back-button" type="button" hidden>← Terug</button><button
+                class="button button-green next-button" type="button">Volgende stap <span>→</span></button><button
+                class="button button-green submit-button" type="submit" hidden><svg viewBox="0 0 24 24"
+                  aria-hidden="true">
+                  <path fill="currentColor"
+                    d="M12.04 2a9.9 9.9 0 0 0-8.52 14.94L2 22l5.2-1.37A9.93 9.93 0 1 0 12.04 2Zm0 18.1a8.12 8.12 0 0 1-4.14-1.13l-.3-.18-3.08.81.82-3-.2-.3a8.1 8.1 0 1 1 6.9 3.8Zm4.45-6.07c-.24-.12-1.44-.71-1.66-.79-.22-.08-.38-.12-.54.12-.16.24-.62.79-.76.95-.14.16-.28.18-.52.06-.24-.12-1.02-.37-1.94-1.19-.72-.64-1.2-1.43-1.34-1.67-.14-.24-.02-.37.1-.49.1-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.31-.74-1.8-.2-.47-.4-.4-.54-.4h-.46c-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2s.86 2.32.98 2.48c.12.16 1.7 2.6 4.12 3.65.57.25 1.02.4 1.37.5.58.18 1.11.15 1.53.09.47-.07 1.44-.59 1.64-1.16.2-.57.2-1.06.14-1.16-.06-.1-.22-.16-.46-.28Z" />
+                </svg> Verzend aanvraag via WhatsApp <span>→</span></button></div>
+            <button type="button" class="print-button" hidden>↓ Bewaar je overzicht als PDF</button>
+            <p class="form-footer">♡ Vrijblijvend aanvragen · Persoonlijk contact</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="packages-section section" id="pakketten">
+      <div class="container">
+        <div class="urgency">
+          <div class="urgency-icon">✦</div>
+          <div><strong>Waarom wachten met opvallen?</strong><span>Vandaag is een mooie dag om te beginnen.</span></div>
+          <div class="urgency-detail">◷ &nbsp; Zet de eerste stap naar meer bereik</div>
+          <div class="countdown-wrap"><span>Vandaag nog</span>
+            <div class="countdown" aria-label="Tijd tot middernacht"><span><b
+                  id="hours">--</b><small>UUR</small></span><span><b
+                  id="minutes">--</b><small>MIN</small></span><span><b id="seconds">--</b><small>SEC</small></span>
+            </div>
+          </div>
+        </div>
+        <div class="section-heading"><span class="section-kicker">EEN PAKKET VOOR IEDEREEN</span>
+          <h2>Grootse plannen beginnen hier.</h2>
+          <p>Kies het pakket dat bij je past. Wij regelen de rest, samen met jou.</p>
+        </div>
+        <div class="package-grid">
+          <article class="package-card">
+            <div class="package-top"><span class="package-label">FIJN OM TE BEGINNEN</span>
+              <h3>Start</h3>
+              <p>Voor een goed idee dat gezien mag worden.</p>
+              <div class="price">€ 179 <span>/ campagne</span></div><small>Inclusief btw</small>
+            </div>
+            <div class="package-content">
+              <div class="package-ribbon">Een vliegende start <span>↗</span></div>
+              <ul>
+                <li><strong>€ 70</strong> advertentiebudget inbegrepen</li>
+                <li><strong>14 dagen</strong> adverteren</li>
+                <li><strong>1</strong> afbeelding of flyer</li>
+                <li>Facebook en Instagram</li>
+                <li>Bereikinschatting vooraf</li>
+                <li>Persoonlijk WhatsApp-contact</li>
+                <li>Eindrapport met resultaten</li>
+              </ul><button class="button button-pink choose-package" type="button" data-package="Start">Kies Start
+                <span>→</span></button>
+            </div>
+          </article>
+          <article class="package-card featured">
+            <div class="featured-badge">✦ &nbsp; ONZE AANRADER</div>
+            <div class="package-top"><span class="package-label">NET DAT BEETJE MEER</span>
+              <h3>Groei</h3>
+              <p>Voor plannen die wel wat extra aandacht verdienen.</p>
+              <div class="price">€ 279 <span>/ campagne</span></div><small>Inclusief btw</small>
+            </div>
+            <div class="package-content">
+              <div class="package-ribbon">Meer ruimte om te groeien <span>↗</span></div>
+              <ul>
+                <li><strong>€ 140</strong> advertentiebudget inbegrepen</li>
+                <li><strong>14 dagen</strong> adverteren</li>
+                <li><strong>2</strong> afbeeldingen en/of video's</li>
+                <li>Persoonlijk advies vooraf</li>
+                <li>Facebook en Instagram</li>
+                <li>Bereikinschatting vooraf</li>
+                <li>Persoonlijk WhatsApp-contact</li>
+                <li>Eindrapport met resultaten</li>
+              </ul><button class="button button-pink choose-package" type="button" data-package="Groei">Kies Groei
+                <span>→</span></button>
+            </div>
+          </article>
+          <article class="package-card">
+            <div class="package-top"><span class="package-label">PAK GROTER UIT</span>
+              <h3>Pro</h3>
+              <p>Voor wie langer en uitgebreider wil opvallen.</p>
+              <div class="price">€ 399 <span>/ campagne</span></div><small>Inclusief btw</small>
+            </div>
+            <div class="package-content">
+              <div class="package-ribbon">Haal meer uit je campagne <span>↗</span></div>
+              <ul>
+                <li><strong>€ 220</strong> advertentiebudget inbegrepen</li>
+                <li><strong>30 dagen</strong> adverteren</li>
+                <li><strong>3</strong> afbeeldingen en/of video's</li>
+                <li>Persoonlijk advies vooraf</li>
+                <li>Facebook en Instagram</li>
+                <li>Bereikinschatting vooraf</li>
+                <li>Persoonlijk WhatsApp-contact</li>
+                <li>Eindrapport met resultaten</li>
+              </ul><button class="button button-pink choose-package" type="button" data-package="Pro">Kies Pro
+                <span>→</span></button>
+            </div>
+          </article>
+        </div>
+        <p class="packages-footnote">Twijfel je over welk pakket bij je past? <a href="https://wa.me/31640727258">Vraag
+            het je ReclameVriend →</a></p>
+      </div>
+    </section>
+
+    <section class="how-section section" id="hoe-werkt-het">
+      <div class="container">
+        <div class="section-heading"><span class="section-kicker">ZO SIMPEL KAN HET ZIJN</span>
+          <h2>Van idee naar advertentie.</h2>
+          <p>Geen ingewikkelde stappen. Gewoon samen aan de slag.</p>
+        </div>
+        <div class="steps-grid">
+          <article><span>01</span>
+            <div>
+              <h3>Vertel ons je idee</h3>
+              <p>Vul het formulier in en vertel wie je wilt bereiken.</p>
+            </div>
+          </article>
+          <article><span>02</span>
+            <div>
+              <h3>Even kennismaken</h3>
+              <p>Bespreek je wensen en stel al je vragen via WhatsApp.</p>
+            </div>
+          </article>
+          <article><span>03</span>
+            <div>
+              <h3>Wij gaan aan de slag</h3>
+              <p>Na betaling plaatsen we je advertentie en houden we je op de hoogte.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="examples-section section" id="voorbeelden">
+      <div class="container">
+        <div class="examples-heading">
+          <div><span class="section-kicker">ZO KAN HET ERUITZIEN</span>
+            <h2>Jouw verhaal, overal in beeld.</h2>
+            <p>Van overzicht tot stories: ontdek waar jouw advertentie kan verschijnen.</p>
+          </div><a href="#aanvragen" class="text-link">Zelf aan de slag <span>→</span></a>
+        </div>
+        <div class="tabs" role="tablist" aria-label="Voorbeelden per platform"><button class="tab active"
+            id="tab-instagram" type="button" role="tab" aria-selected="true" aria-controls="panel-instagram">◎ &nbsp;
+            Instagram <span>4</span></button><button class="tab" id="tab-facebook" type="button" role="tab"
+            aria-selected="false" aria-controls="panel-facebook" tabindex="-1">f &nbsp; Facebook <span>6</span></button>
+        </div>
+        <div id="panel-instagram" class="example-grid" role="tabpanel" aria-labelledby="tab-instagram">
+          <figure><img src="examples/instagram-overzicht.png" alt="Voorbeeld van een Instagram-overzicht advertentie"
+              loading="lazy">
+            <figcaption>Instagram overzicht <span>↗</span></figcaption>
+          </figure>
+          <figure><img src="examples/instagram-profieloverzicht.png"
+              alt="Voorbeeld van een Instagram-profieloverzicht advertentie" loading="lazy">
+            <figcaption>Profieloverzicht <span>↗</span></figcaption>
+          </figure>
+          <figure><img src="examples/instagram-reels.png" alt="Voorbeeld van een Instagram Reels advertentie"
+              loading="lazy">
+            <figcaption>Instagram Reels <span>↗</span></figcaption>
+          </figure>
+          <figure><img src="examples/instagram-stories.png" alt="Voorbeeld van een Instagram Stories advertentie"
+              loading="lazy">
+            <figcaption>Instagram Stories <span>↗</span></figcaption>
+          </figure>
+        </div>
+        <div id="panel-facebook" class="example-grid" role="tabpanel" aria-labelledby="tab-facebook" hidden>
+          <figure><img src="examples/facebook-overzicht.png" alt="Voorbeeld van een Facebook-overzicht advertentie"
+              loading="lazy">
+            <figcaption>Facebook overzicht <span>↗</span></figcaption>
+          </figure>
+          <figure><img src="examples/facebook-profieloverzicht.png"
+              alt="Voorbeeld van een Facebook-profieloverzicht advertentie" loading="lazy">
+            <figcaption>Profieloverzicht <span>↗</span></figcaption>
+          </figure>
+          <figure><img src="examples/facebook-marketplace.png" alt="Voorbeeld van een Facebook Marketplace advertentie"
+              loading="lazy">
+            <figcaption>Facebook Marketplace <span>↗</span></figcaption>
+          </figure>
+          <figure><img src="examples/facebook-reel-instream.png"
+              alt="Voorbeeld van een Facebook Reels instream advertentie" loading="lazy">
+            <figcaption>Reels instream <span>↗</span></figcaption>
+          </figure>
+          <figure><img src="examples/facebook-reels-overlay.png"
+              alt="Voorbeeld van een Facebook Reels overlay advertentie" loading="lazy">
+            <figcaption>Reels overlay <span>↗</span></figcaption>
+          </figure>
+          <figure><img src="examples/facebook-stories.png" alt="Voorbeeld van een Facebook Stories advertentie"
+              loading="lazy">
+            <figcaption>Facebook Stories <span>↗</span></figcaption>
+          </figure>
+        </div>
+        <div class="cta-explainer">
+          <div class="cta-explainer-icon">↗</div>
+          <div><strong>Jouw advertentie, jouw knop.</strong>
+            <p>De voorbeelden tonen ‘Meer informatie’. Je kunt ook een andere knop kiezen die bij je doel past.</p>
+            <details>
+              <summary>Bekijk alle 16 mogelijkheden</summary>
+              <p>Ik ben geïnteresseerd · Abonneren · Meer bekijken · Downloaden · Nu aanvragen · Nu boeken · Tickets
+                kopen · Contact met ons opnemen · Aanbieding claimen · Offerte aanvragen · Aanvangstijden bekijken ·
+                Details weergeven · Meer informatie · Nu luisteren · Nu bestellen · Game spelen</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq-section section" id="veelgestelde-vragen">
+      <div class="container faq-layout">
+        <div><span class="section-kicker">WE HELPEN JE GRAAG</span>
+          <h2>Goed om te weten.</h2>
+          <p>Een vraag? Grote kans dat je het antwoord hier vindt. En anders staan we voor je klaar.</p><a
+            class="button button-outline" href="https://wa.me/31640727258">Stel je vraag via WhatsApp <span>↗</span></a>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>Hoe lang duurt het voordat mijn advertentie online staat?</summary>
+            <p>Het kan 1 à 2 dagen duren. Na betaling wordt je advertentie die dag nog gepubliceerd.</p>
+          </details>
+          <details>
+            <summary>Waar wordt mijn advertentie weergegeven?</summary>
+            <p>Je advertentie wordt via Meta op Facebook en Instagram gepromoot, bijvoorbeeld in het overzicht, reels en
+              op andere plekken. Standaard gebruiken we de Facebookpagina van ReclameVriend. Heb je een eigen pagina?
+              Laat het ons weten.</p>
+          </details>
+          <details>
+            <summary>Krijg ik een factuur?</summary>
+            <p>Ja, je krijgt altijd een factuur direct na betaling.</p>
+          </details>
+          <details>
+            <summary>Hoe weet ik wat mijn advertentie heeft opgeleverd?</summary>
+            <p>Aan het einde van de looptijd ontvang je een rapport met financiële gegevens en statistieken. Ook
+              tussendoor kun je ons naar de resultaten vragen.</p>
+          </details>
+          <details>
+            <summary>Moet ik zelf verstand hebben van adverteren?</summary>
+            <p>Nee hoor! Vertel ons wat je wilt bereiken en we helpen je verder via WhatsApp.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="help-bar">
+      <div class="container help-inner"><strong>Hulp nodig? Daar zijn vrienden voor.</strong><span>♡ &nbsp; <b>Heb je
+            een vraag?</b><br><a href="#veelgestelde-vragen">Bekijk de veelgestelde vragen →</a></span><span>☏ &nbsp;
+          <b>Kom je er niet uit?</b><br><a href="https://wa.me/31640727258">Neem contact op via WhatsApp →</a></span>
+      </div>
+    </div>
+    <div class="footer-main">
+      <div class="container footer-grid">
+        <div class="footer-about"><img src="logo.png" alt="ReclameVriend.nl">
+          <p>Voor grote plannen, kleine ondernemers en alles daartussenin. Samen zetten we jouw verhaal op de kaart.</p>
+          <span>KvK-nummer: 77744438</span>
+        </div>
+        <div>
+          <h3>Ontdek</h3><a href="#pakketten">Onze pakketten</a><a href="#voorbeelden">Voorbeelden</a><a
+            href="#hoe-werkt-het">Zo werkt het</a><a href="#aanvragen">Aanvraag starten</a>
+        </div>
+        <div>
+          <h3>Hulp &amp; contact</h3><a href="#veelgestelde-vragen">Veelgestelde vragen</a><a
+            href="https://wa.me/31640727258">WhatsApp ons</a><a href="#voorwaarden">Voorwaarden &amp; privacy</a>
+        </div>
+        <div>
+          <h3>Klaar om op te vallen?</h3>
+          <p>Jouw volgende klant is misschien dichterbij dan je denkt.</p><a class="button button-pink"
+            href="#aanvragen">Start je aanvraag <span>→</span></a>
+        </div>
+      </div>
+      <div class="container legal" id="voorwaarden">
+        <details>
+          <summary>Voorwaarden en privacyinformatie</summary>
+          <p>Een opdracht wordt uitgevoerd na betaling. Er is geen garantie op bereik, klikken of klanten. ReclameVriend
+            kan advertenties weigeren of stoppen en is niet verantwoordelijk voor storingen, blokkades of afkeuringen
+            door Meta voor zover de wet dat toestaat. Je verklaart dat je de rechten hebt op de aangeleverde teksten en
+            beelden. Extra werkzaamheden buiten het pakket worden vooraf besproken en kunnen extra kosten meebrengen.
+            Vraag ons vóór betaling naar de volledige voorwaarden, het herroepingsrecht en wat er bij annulering of
+            afkeuring met het budget gebeurt.</p>
+          <p>De gegevens die je invult worden via WhatsApp gedeeld om je aanvraag te behandelen. Voeg eventuele
+            bestanden zelf toe in WhatsApp. WhatsApp verwerkt gegevens volgens zijn eigen privacyvoorwaarden. Neem
+            contact met ons op voor vragen over je gegevens of ons privacybeleid.</p>
+        </details>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container"><span>© <span id="year"></span> ReclameVriend.nl</span><span>Met aandacht gemaakt voor jouw
+          verhaal <b>♥</b></span></div>
+    </div>
+  </footer>
+
+  <div id="print-summary" aria-hidden="true"></div>
+</body>
+
+</html>
