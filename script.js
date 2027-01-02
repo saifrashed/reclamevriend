@@ -9,7 +9,7 @@ const contactMethod = document.querySelector('#contact-method');
 const contactTarget = document.querySelector('#contact-target');
 const customerType = document.querySelector('#customer-type');
 const businessFields = document.querySelector('#business-fields');
-const creative = document.querySelector('#creative');
+const consumerConsents = document.querySelector('#consumer-consents');
 let currentStep = 0;
 
 function showStep(index) {
@@ -60,6 +60,12 @@ customerType.addEventListener('change', () => {
     input.required = business;
     input.disabled = !business;
   });
+  const consumer = customerType.value === 'Particulier';
+  consumerConsents.hidden = !consumer;
+  consumerConsents.querySelectorAll('input').forEach(input => {
+    input.disabled = !consumer;
+    if (!consumer) input.checked = false;
+  });
 });
 customerType.dispatchEvent(new Event('change'));
 
@@ -73,14 +79,23 @@ document.querySelectorAll('.choose-package').forEach(button => {
   });
 });
 
-function getSummary() {
-  const entries = [...new FormData(form).entries()]
-    .filter(([name, value]) => name !== 'Akkoord' && typeof value === 'string' && value.trim());
-  if (creative.files.length) {
-    entries.push(['Geselecteerde bestanden (zelf toevoegen in WhatsApp)', [...creative.files].map(file => file.name).join(', ')]);
-  }
-  entries.push(['Akkoord met voorwaarden en privacyinformatie', 'Ja']);
-  return entries;
+function getGroups() {
+  const formData = new FormData(form);
+  return steps.map((step, index) => {
+    const title = labels[index]?.querySelector('span')?.textContent ?? '';
+    const seen = new Set();
+    const entries = [];
+    for (const field of step.querySelectorAll('[name]')) {
+      if (seen.has(field.name)) continue;
+      seen.add(field.name);
+      const value = formData.get(field.name);
+      if (typeof value === 'string' && value.trim()) entries.push([field.name, value]);
+    }
+    if (index === 3 && customerType.value === 'Particulier') {
+      consumerConsents.querySelectorAll('input:not(:checked)').forEach(input => entries.push([input.name, 'Nee']));
+    }
+    return { title, entries };
+  }).filter(group => group.entries.length);
 }
 
 function validateAll() {
@@ -94,8 +109,9 @@ function validateAll() {
 form.addEventListener('submit', event => {
   event.preventDefault();
   if (!validateAll()) return;
-  const lines = getSummary().map(([name, value]) => `${name}: ${value}`);
-  const message = `Hallo ReclameVriend! Ik wil graag een advertentie aanvragen.\n\n${lines.join('\n')}\n\nIk voeg eventuele bestanden zelf toe aan dit gesprek.`;
+  const sections = getGroups().map(group =>
+    `*${group.title}*\n${group.entries.map(([name, value]) => `• ${name}: ${value}`).join('\n')}`);
+  const message = `Hallo ReclameVriend!\nIk wil graag een advertentie aanvragen.\n\n${sections.join('\n\n')}\n\nIk voeg eventuele bestanden zelf toe aan dit gesprek.`;
   window.location.href = `https://wa.me/31640727258?text=${encodeURIComponent(message)}`;
 });
 
@@ -107,15 +123,20 @@ printButton.addEventListener('click', () => {
   title.textContent = 'Aanvraag ReclameVriend';
   const intro = document.createElement('p');
   intro.textContent = 'Bewaar dit overzicht als PDF via het afdrukvenster. Voeg je bestanden zelf toe in WhatsApp.';
-  const list = document.createElement('dl');
-  getSummary().forEach(([name, value]) => {
-    const term = document.createElement('dt');
-    const description = document.createElement('dd');
-    term.textContent = name;
-    description.textContent = value;
-    list.append(term, description);
+  summary.append(title, intro);
+  getGroups().forEach(group => {
+    const heading = document.createElement('h2');
+    heading.textContent = group.title;
+    const list = document.createElement('dl');
+    group.entries.forEach(([name, value]) => {
+      const term = document.createElement('dt');
+      const description = document.createElement('dd');
+      term.textContent = name;
+      description.textContent = value;
+      list.append(term, description);
+    });
+    summary.append(heading, list);
   });
-  summary.append(title, intro, list);
   window.print();
 });
 

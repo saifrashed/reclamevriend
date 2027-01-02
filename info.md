@@ -31,7 +31,7 @@ Alle prijzen zijn inclusief btw.
 Formulier:
 
 1. Jouw advertentie
- - Flyer uploaden (afbeelding of pdf)
+ - Afbeeldingen en flyers kunnen na het openen van WhatsApp in het gesprek worden toegevoegd
  - Koptekst
  - Beschrijving
  - Hoe bereiken mensen je? (Bellen, WhatsApp, website)
